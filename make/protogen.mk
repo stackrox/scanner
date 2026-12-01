@@ -59,9 +59,15 @@ $(PROTO_GOBIN):
 PROTOC_ZIP := protoc-$(PROTOC_VERSION)-$(PROTOC_ARCH)-x86_64.zip
 PROTOC_FILE := $(PROTOC_DOWNLOADS_DIR)/$(PROTOC_ZIP)
 
-$(PROTOC_FILE): $(PROTOC_DOWNLOADS_DIR)
+$(PROTOC_FILE): | $(PROTOC_DOWNLOADS_DIR)
 	@echo "+ $@"
-	$(SILENT)wget -q "https://github.com/protocolbuffers/protobuf/releases/download/v$(PROTOC_VERSION)/$(PROTOC_ZIP)" -O "$@"
+	$(SILENT)set -e; \
+		tmp=$$(mktemp "$@.XXXXXX"); \
+		trap 'rm -f "$$tmp"' EXIT; \
+		curl --fail --location --silent --show-error \
+			--retry 3 --retry-max-time 60 --max-time 30 --output "$$tmp" \
+			"https://github.com/protocolbuffers/protobuf/releases/download/v$(PROTOC_VERSION)/$(PROTOC_ZIP)"; \
+		mv "$$tmp" "$@"
 
 .PRECIOUS: $(PROTOC_FILE)
 
