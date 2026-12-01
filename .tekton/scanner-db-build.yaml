@@ -38,9 +38,8 @@ spec:
     value: 'true'
   - name: hermetic
     value: "true"
-  # No dependencies are required for scanner-db image.
   - name: prefetch-input
-    value: ''
+    value: '{ "type": "rpm", "path": "image/db/rhel" }'
   - name: build-source-image
     value: 'true'
   - name: build-target-stage

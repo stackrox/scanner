@@ -1,0 +1,152 @@
+---
+lockfileVersion: 1
+lockfileVendor: redhat
+arches:
+- arch: aarch64
+  packages:
+  - url: https://cdn.redhat.com/content/dist/rhel8/8/aarch64/baseos/os/Packages/j/json-glib-1.4.4-2.el8_10.aarch64.rpm
+    repoid: rhel-8-for-aarch64-baseos-rpms
+    checksum: sha256:a119e62cac5f96a346d9b7181cb114e44220e632fcec1a225eaeb8cffed2e4c3
+    name: json-glib
+    evr: 1.4.4-2.el8_10
+    sourcerpm: json-glib-1.4.4-2.el8_10.src.rpm
+  - url: https://cdn.redhat.com/content/dist/rhel8/8/aarch64/baseos/os/Packages/k/krb5-libs-1.18.2-34.el8_10.1.aarch64.rpm
+    repoid: rhel-8-for-aarch64-baseos-rpms
+    checksum: sha256:34bb1423d0e0c62eda3d968a11382c4f0f93686fd695255c0f2c5bf6447d976b
+    name: krb5-libs
+    evr: 1.18.2-34.el8_10.1
+    sourcerpm: krb5-1.18.2-34.el8_10.1.src.rpm
+  - url: https://cdn.redhat.com/content/dist/rhel8/8/aarch64/baseos/os/Packages/s/sqlite-libs-3.26.0-28.el8_10.aarch64.rpm
+    repoid: rhel-8-for-aarch64-baseos-rpms
+    checksum: sha256:bbd8ed70ff5fe3edfa1bde01751c0941968d9acf02df66d6dbfde292fe355762
+    name: sqlite-libs
+    evr: 3.26.0-28.el8_10
+    sourcerpm: sqlite-3.26.0-28.el8_10.src.rpm
+  source:
+  - url: https://cdn.redhat.com/content/dist/rhel8/8/aarch64/baseos/source/SRPMS/Packages/j/json-glib-1.4.4-2.el8_10.src.rpm
+    repoid: rhel-8-for-aarch64-baseos-source-rpms
+    checksum: sha256:ae165a384c2d45918d967f325fcc49efe4f1c425c9b89116c88eed54bc664836
+    name: json-glib
+    evr: 1.4.4-2.el8_10
+  - url: https://cdn.redhat.com/content/dist/rhel8/8/aarch64/baseos/source/SRPMS/Packages/k/krb5-1.18.2-34.el8_10.1.src.rpm
+    repoid: rhel-8-for-aarch64-baseos-source-rpms
+    checksum: sha256:a268c5950fb943d937d7b95ef0388e4ef854f869d727d8facf889f7d745bc9a9
+    name: krb5
+    evr: 1.18.2-34.el8_10.1
+  - url: https://cdn.redhat.com/content/dist/rhel8/8/aarch64/baseos/source/SRPMS/Packages/s/sqlite-3.26.0-28.el8_10.src.rpm
+    repoid: rhel-8-for-aarch64-baseos-source-rpms
+    checksum: sha256:0d17664b32d878b16369837f3c0560fd091ff19e930bf53121a318fc993f66b7
+    name: sqlite
+    evr: 3.26.0-28.el8_10
+  module_metadata: []
+- arch: ppc64le
+  packages:
+  - url: https://cdn.redhat.com/content/dist/rhel8/8/ppc64le/baseos/os/Packages/j/json-glib-1.4.4-2.el8_10.ppc64le.rpm
+    repoid: rhel-8-for-ppc64le-baseos-rpms
+    checksum: sha256:978d76869ba24e878999a36027276f80d0877b4659713cd6a0bf231fb0573c88
+    name: json-glib
+    evr: 1.4.4-2.el8_10
+    sourcerpm: json-glib-1.4.4-2.el8_10.src.rpm
+  - url: https://cdn.redhat.com/content/dist/rhel8/8/ppc64le/baseos/os/Packages/k/krb5-libs-1.18.2-34.el8_10.1.ppc64le.rpm
+    repoid: rhel-8-for-ppc64le-baseos-rpms
+    checksum: sha256:761aefefd1823474f5fdf56c16c8227af1cf9e4138078159546fa504542c7fa2
+    name: krb5-libs
+    evr: 1.18.2-34.el8_10.1
+    sourcerpm: krb5-1.18.2-34.el8_10.1.src.rpm
+  - url: https://cdn.redhat.com/content/dist/rhel8/8/ppc64le/baseos/os/Packages/s/sqlite-libs-3.26.0-28.el8_10.ppc64le.rpm
+    repoid: rhel-8-for-ppc64le-baseos-rpms
+    checksum: sha256:1a09207d07d5490c13ec1bd43aa922cec453ac595d395552bd8b1693977cefec
+    name: sqlite-libs
+    evr: 3.26.0-28.el8_10
+    sourcerpm: sqlite-3.26.0-28.el8_10.src.rpm
+  source:
+  - url: https://cdn.redhat.com/content/dist/rhel8/8/ppc64le/baseos/source/SRPMS/Packages/j/json-glib-1.4.4-2.el8_10.src.rpm
+    repoid: rhel-8-for-ppc64le-baseos-source-rpms
+    checksum: sha256:ae165a384c2d45918d967f325fcc49efe4f1c425c9b89116c88eed54bc664836
+    name: json-glib
+    evr: 1.4.4-2.el8_10
+  - url: https://cdn.redhat.com/content/dist/rhel8/8/ppc64le/baseos/source/SRPMS/Packages/k/krb5-1.18.2-34.el8_10.1.src.rpm
+    repoid: rhel-8-for-ppc64le-baseos-source-rpms
+    checksum: sha256:a268c5950fb943d937d7b95ef0388e4ef854f869d727d8facf889f7d745bc9a9
+    name: krb5
+    evr: 1.18.2-34.el8_10.1
+  - url: https://cdn.redhat.com/content/dist/rhel8/8/ppc64le/baseos/source/SRPMS/Packages/s/sqlite-3.26.0-28.el8_10.src.rpm
+    repoid: rhel-8-for-ppc64le-baseos-source-rpms
+    checksum: sha256:0d17664b32d878b16369837f3c0560fd091ff19e930bf53121a318fc993f66b7
+    name: sqlite
+    evr: 3.26.0-28.el8_10
+  module_metadata: []
+- arch: s390x
+  packages:
+  - url: https://cdn.redhat.com/content/dist/rhel8/8/s390x/baseos/os/Packages/j/json-glib-1.4.4-2.el8_10.s390x.rpm
+    repoid: rhel-8-for-s390x-baseos-rpms
+    checksum: sha256:f771032da33d94928927184b14277023a946f0d0481205f0ce00ab91fa5a8ab3
+    name: json-glib
+    evr: 1.4.4-2.el8_10
+    sourcerpm: json-glib-1.4.4-2.el8_10.src.rpm
+  - url: https://cdn.redhat.com/content/dist/rhel8/8/s390x/baseos/os/Packages/k/krb5-libs-1.18.2-34.el8_10.1.s390x.rpm
+    repoid: rhel-8-for-s390x-baseos-rpms
+    checksum: sha256:219dd10222d9e287b07b6d10e41ee433a4e5e1b6e54c33ae36cc2494e9231268
+    name: krb5-libs
+    evr: 1.18.2-34.el8_10.1
+    sourcerpm: krb5-1.18.2-34.el8_10.1.src.rpm
+  - url: https://cdn.redhat.com/content/dist/rhel8/8/s390x/baseos/os/Packages/s/sqlite-libs-3.26.0-28.el8_10.s390x.rpm
+    repoid: rhel-8-for-s390x-baseos-rpms
+    checksum: sha256:d9a27f07e9d6b171f4963ee123658f4cf37eb6ea571dc658382fe81ea8d2330e
+    name: sqlite-libs
+    evr: 3.26.0-28.el8_10
+    sourcerpm: sqlite-3.26.0-28.el8_10.src.rpm
+  source:
+  - url: https://cdn.redhat.com/content/dist/rhel8/8/s390x/baseos/source/SRPMS/Packages/j/json-glib-1.4.4-2.el8_10.src.rpm
+    repoid: rhel-8-for-s390x-baseos-source-rpms
+    checksum: sha256:ae165a384c2d45918d967f325fcc49efe4f1c425c9b89116c88eed54bc664836
+    name: json-glib
+    evr: 1.4.4-2.el8_10
+  - url: https://cdn.redhat.com/content/dist/rhel8/8/s390x/baseos/source/SRPMS/Packages/k/krb5-1.18.2-34.el8_10.1.src.rpm
+    repoid: rhel-8-for-s390x-baseos-source-rpms
+    checksum: sha256:a268c5950fb943d937d7b95ef0388e4ef854f869d727d8facf889f7d745bc9a9
+    name: krb5
+    evr: 1.18.2-34.el8_10.1
+  - url: https://cdn.redhat.com/content/dist/rhel8/8/s390x/baseos/source/SRPMS/Packages/s/sqlite-3.26.0-28.el8_10.src.rpm
+    repoid: rhel-8-for-s390x-baseos-source-rpms
+    checksum: sha256:0d17664b32d878b16369837f3c0560fd091ff19e930bf53121a318fc993f66b7
+    name: sqlite
+    evr: 3.26.0-28.el8_10
+  module_metadata: []
+- arch: x86_64
+  packages:
+  - url: https://cdn.redhat.com/content/dist/rhel8/8/x86_64/baseos/os/Packages/j/json-glib-1.4.4-2.el8_10.x86_64.rpm
+    repoid: rhel-8-for-x86_64-baseos-rpms
+    checksum: sha256:f7672984c76ab798b8d5fdae61663d6b2426ce6a9cb4782bf1d1490a5eebe8e1
+    name: json-glib
+    evr: 1.4.4-2.el8_10
+    sourcerpm: json-glib-1.4.4-2.el8_10.src.rpm
+  - url: https://cdn.redhat.com/content/dist/rhel8/8/x86_64/baseos/os/Packages/k/krb5-libs-1.18.2-34.el8_10.1.x86_64.rpm
+    repoid: rhel-8-for-x86_64-baseos-rpms
+    checksum: sha256:e49168e3c7121cc6b9eec86537fc8ff7f2ba25b9da5604e796917593fbf4b0d8
+    name: krb5-libs
+    evr: 1.18.2-34.el8_10.1
+    sourcerpm: krb5-1.18.2-34.el8_10.1.src.rpm
+  - url: https://cdn.redhat.com/content/dist/rhel8/8/x86_64/baseos/os/Packages/s/sqlite-libs-3.26.0-28.el8_10.x86_64.rpm
+    repoid: rhel-8-for-x86_64-baseos-rpms
+    checksum: sha256:8260d2625eb81059cdb877ef7653968b9d9705ad925565b31e2a7632f11f31a1
+    name: sqlite-libs
+    evr: 3.26.0-28.el8_10
+    sourcerpm: sqlite-3.26.0-28.el8_10.src.rpm
+  source:
+  - url: https://cdn.redhat.com/content/dist/rhel8/8/x86_64/baseos/source/SRPMS/Packages/j/json-glib-1.4.4-2.el8_10.src.rpm
+    repoid: rhel-8-for-x86_64-baseos-source-rpms
+    checksum: sha256:ae165a384c2d45918d967f325fcc49efe4f1c425c9b89116c88eed54bc664836
+    name: json-glib
+    evr: 1.4.4-2.el8_10
+  - url: https://cdn.redhat.com/content/dist/rhel8/8/x86_64/baseos/source/SRPMS/Packages/k/krb5-1.18.2-34.el8_10.1.src.rpm
+    repoid: rhel-8-for-x86_64-baseos-source-rpms
+    checksum: sha256:a268c5950fb943d937d7b95ef0388e4ef854f869d727d8facf889f7d745bc9a9
+    name: krb5
+    evr: 1.18.2-34.el8_10.1
+  - url: https://cdn.redhat.com/content/dist/rhel8/8/x86_64/baseos/source/SRPMS/Packages/s/sqlite-3.26.0-28.el8_10.src.rpm
+    repoid: rhel-8-for-x86_64-baseos-source-rpms
+    checksum: sha256:0d17664b32d878b16369837f3c0560fd091ff19e930bf53121a318fc993f66b7
+    name: sqlite
+    evr: 3.26.0-28.el8_10
+  module_metadata: []
