@@ -1,9 +1,17 @@
 upgradePackages:
+- emacs-filesystem
 - json-glib
 - krb5-libs
+- postgresql
+- postgresql-contrib
+- postgresql-private-libs
+- postgresql-server
+- postgresql-upgrade
 - sqlite-libs
+moduleEnable:
+- postgresql:15
 contentOrigin:
-  repofiles: [ "../../../rpms.rhel.repo" ]
+  repofiles: [ "../../../rpms.rhel.repo", "rpms.appstream.repo" ]
 context:
   containerfile:
     file: konflux.Dockerfile

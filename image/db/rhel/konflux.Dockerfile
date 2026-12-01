@@ -30,7 +30,12 @@ COPY image/db/rhel/scripts/docker-entrypoint.sh \
 
 COPY LICENSE /licenses/LICENSE
 
-RUN dnf -y --disablerepo='*' --enablerepo='rhel-8-for-*-baseos-rpms' upgrade json-glib krb5-libs sqlite-libs && \
+# The prefetched AppStream repository contains the locked PostgreSQL 15 RPMs.
+RUN dnf -y --disablerepo='*' \
+        --enablerepo='rhel-8-for-*-baseos-rpms,rhel-8-for-*-appstream-rpms' \
+        --setopt='rhel-8-for-*-appstream-rpms.module_hotfixes=true' \
+        upgrade emacs-filesystem json-glib krb5-libs 'postgresql*' sqlite-libs && \
+    test "$(rpm -q --qf '%{VERSION}' postgresql-server | cut -d. -f2)" -ge 20 && \
     localedef -f UTF-8 -i en_US en_US.UTF-8 && \
     mkdir -p /var/lib/postgresql && \
     groupmod -g 70 postgres && \
