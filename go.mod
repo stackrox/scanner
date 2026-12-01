@@ -1,6 +1,6 @@
 module github.com/stackrox/scanner
 
-go 1.26.5
+go 1.26.10
 
 require (
 	cloud.google.com/go/storage v1.63.1
