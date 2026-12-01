@@ -1,0 +1,108 @@
+---
+lockfileVersion: 1
+lockfileVendor: redhat
+arches:
+- arch: aarch64
+  packages:
+  - url: https://cdn.redhat.com/content/dist/rhel9/9/aarch64/baseos/os/Packages/j/json-glib-1.6.6-1.el9_9.1.aarch64.rpm
+    repoid: rhel-9-for-aarch64-baseos-rpms
+    checksum: sha256:7a5ad6ade7f2f44372d46f55b203a89452e30725082b7788d10948cbc3e76585
+    name: json-glib
+    evr: 1.6.6-1.el9_9.1
+    sourcerpm: json-glib-1.6.6-1.el9_9.1.src.rpm
+  - url: https://cdn.redhat.com/content/dist/rhel9/9/aarch64/baseos/os/Packages/s/sqlite-libs-3.34.1-12.el9_9.aarch64.rpm
+    repoid: rhel-9-for-aarch64-baseos-rpms
+    checksum: sha256:0ba39a53b41a3d55359f92bda9f01ec76d725684ee17416afd174bc6bd1e7a5b
+    name: sqlite-libs
+    evr: 3.34.1-12.el9_9
+    sourcerpm: sqlite-3.34.1-12.el9_9.src.rpm
+  source:
+  - url: https://cdn.redhat.com/content/dist/rhel9/9/aarch64/baseos/source/SRPMS/Packages/j/json-glib-1.6.6-1.el9_9.1.src.rpm
+    repoid: rhel-9-for-aarch64-baseos-source-rpms
+    checksum: sha256:fc21b842fcd2924f3cc9d6d6688825ea4e4b9cbc0d8c3e5a3dc7f0965ab10ee0
+    name: json-glib
+    evr: 1.6.6-1.el9_9.1
+  - url: https://cdn.redhat.com/content/dist/rhel9/9/aarch64/baseos/source/SRPMS/Packages/s/sqlite-3.34.1-12.el9_9.src.rpm
+    repoid: rhel-9-for-aarch64-baseos-source-rpms
+    checksum: sha256:e12cdbf54fd62d3b91b49a0ce753a5e23b520393a80f76b49fc8f036c031468d
+    name: sqlite
+    evr: 3.34.1-12.el9_9
+  module_metadata: []
+- arch: ppc64le
+  packages:
+  - url: https://cdn.redhat.com/content/dist/rhel9/9/ppc64le/baseos/os/Packages/j/json-glib-1.6.6-1.el9_9.1.ppc64le.rpm
+    repoid: rhel-9-for-ppc64le-baseos-rpms
+    checksum: sha256:9b5533eef88ba2dbaf022443f354cc5fc5abce7b109a0cb1ec479051cd997b5c
+    name: json-glib
+    evr: 1.6.6-1.el9_9.1
+    sourcerpm: json-glib-1.6.6-1.el9_9.1.src.rpm
+  - url: https://cdn.redhat.com/content/dist/rhel9/9/ppc64le/baseos/os/Packages/s/sqlite-libs-3.34.1-12.el9_9.ppc64le.rpm
+    repoid: rhel-9-for-ppc64le-baseos-rpms
+    checksum: sha256:7a83579e2278bf45cb793a7c188aec4cc2f4ef08cdb1e1e7b09366258edc3573
+    name: sqlite-libs
+    evr: 3.34.1-12.el9_9
+    sourcerpm: sqlite-3.34.1-12.el9_9.src.rpm
+  source:
+  - url: https://cdn.redhat.com/content/dist/rhel9/9/ppc64le/baseos/source/SRPMS/Packages/j/json-glib-1.6.6-1.el9_9.1.src.rpm
+    repoid: rhel-9-for-ppc64le-baseos-source-rpms
+    checksum: sha256:fc21b842fcd2924f3cc9d6d6688825ea4e4b9cbc0d8c3e5a3dc7f0965ab10ee0
+    name: json-glib
+    evr: 1.6.6-1.el9_9.1
+  - url: https://cdn.redhat.com/content/dist/rhel9/9/ppc64le/baseos/source/SRPMS/Packages/s/sqlite-3.34.1-12.el9_9.src.rpm
+    repoid: rhel-9-for-ppc64le-baseos-source-rpms
+    checksum: sha256:e12cdbf54fd62d3b91b49a0ce753a5e23b520393a80f76b49fc8f036c031468d
+    name: sqlite
+    evr: 3.34.1-12.el9_9
+  module_metadata: []
+- arch: s390x
+  packages:
+  - url: https://cdn.redhat.com/content/dist/rhel9/9/s390x/baseos/os/Packages/j/json-glib-1.6.6-1.el9_9.1.s390x.rpm
+    repoid: rhel-9-for-s390x-baseos-rpms
+    checksum: sha256:2f56cdeeeb035375a68a560302feba1b3be76cc46077a529c639ecc5d1c0169f
+    name: json-glib
+    evr: 1.6.6-1.el9_9.1
+    sourcerpm: json-glib-1.6.6-1.el9_9.1.src.rpm
+  - url: https://cdn.redhat.com/content/dist/rhel9/9/s390x/baseos/os/Packages/s/sqlite-libs-3.34.1-12.el9_9.s390x.rpm
+    repoid: rhel-9-for-s390x-baseos-rpms
+    checksum: sha256:89da293ac0fe4afe7ae2d993b91d58cbd09f2f7d7e787fe614c4b3d59254c2d6
+    name: sqlite-libs
+    evr: 3.34.1-12.el9_9
+    sourcerpm: sqlite-3.34.1-12.el9_9.src.rpm
+  source:
+  - url: https://cdn.redhat.com/content/dist/rhel9/9/s390x/baseos/source/SRPMS/Packages/j/json-glib-1.6.6-1.el9_9.1.src.rpm
+    repoid: rhel-9-for-s390x-baseos-source-rpms
+    checksum: sha256:fc21b842fcd2924f3cc9d6d6688825ea4e4b9cbc0d8c3e5a3dc7f0965ab10ee0
+    name: json-glib
+    evr: 1.6.6-1.el9_9.1
+  - url: https://cdn.redhat.com/content/dist/rhel9/9/s390x/baseos/source/SRPMS/Packages/s/sqlite-3.34.1-12.el9_9.src.rpm
+    repoid: rhel-9-for-s390x-baseos-source-rpms
+    checksum: sha256:e12cdbf54fd62d3b91b49a0ce753a5e23b520393a80f76b49fc8f036c031468d
+    name: sqlite
+    evr: 3.34.1-12.el9_9
+  module_metadata: []
+- arch: x86_64
+  packages:
+  - url: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/baseos/os/Packages/j/json-glib-1.6.6-1.el9_9.1.x86_64.rpm
+    repoid: rhel-9-for-x86_64-baseos-rpms
+    checksum: sha256:456784d567b679c7e5d6d5056ee7140c8321eaa95d0ef6d2286df7e9a8cc831c
+    name: json-glib
+    evr: 1.6.6-1.el9_9.1
+    sourcerpm: json-glib-1.6.6-1.el9_9.1.src.rpm
+  - url: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/baseos/os/Packages/s/sqlite-libs-3.34.1-12.el9_9.x86_64.rpm
+    repoid: rhel-9-for-x86_64-baseos-rpms
+    checksum: sha256:05db28a5bed8569e71f3a9259451c59f4c224238708e440ee7b93f06425d2529
+    name: sqlite-libs
+    evr: 3.34.1-12.el9_9
+    sourcerpm: sqlite-3.34.1-12.el9_9.src.rpm
+  source:
+  - url: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/baseos/source/SRPMS/Packages/j/json-glib-1.6.6-1.el9_9.1.src.rpm
+    repoid: rhel-9-for-x86_64-baseos-source-rpms
+    checksum: sha256:fc21b842fcd2924f3cc9d6d6688825ea4e4b9cbc0d8c3e5a3dc7f0965ab10ee0
+    name: json-glib
+    evr: 1.6.6-1.el9_9.1
+  - url: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/baseos/source/SRPMS/Packages/s/sqlite-3.34.1-12.el9_9.src.rpm
+    repoid: rhel-9-for-x86_64-baseos-source-rpms
+    checksum: sha256:e12cdbf54fd62d3b91b49a0ce753a5e23b520393a80f76b49fc8f036c031468d
+    name: sqlite
+    evr: 3.34.1-12.el9_9
+  module_metadata: []

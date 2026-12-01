@@ -30,7 +30,8 @@ COPY image/db/rhel/scripts/docker-entrypoint.sh \
 
 COPY LICENSE /licenses/LICENSE
 
-RUN localedef -f UTF-8 -i en_US en_US.UTF-8 && \
+RUN dnf -y --disablerepo='*' --enablerepo='rhel-9-for-*-baseos-rpms' upgrade json-glib sqlite-libs && \
+    localedef -f UTF-8 -i en_US en_US.UTF-8 && \
     mkdir -p /var/lib/postgresql && \
     groupmod -g 70 postgres && \
     usermod -u 70 postgres -d /var/lib/postgresql && \
