@@ -10,6 +10,36 @@ arches:
     name: json-glib
     evr: 1.6.6-1.el9_9.1
     sourcerpm: json-glib-1.6.6-1.el9_9.1.src.rpm
+  - url: https://cdn.redhat.com/content/dist/rhel9/9/aarch64/appstream/os/Packages/p/postgresql-15.20-1.module+el9.9.0+25460+84732953.aarch64.rpm
+    repoid: rhel-9-for-aarch64-appstream-rpms
+    checksum: sha256:cd5543510f18a0c305efa38e0b8d144af2a2a7cfc0741a5a010675de9c412897
+    name: postgresql
+    evr: 15.20-1.module+el9.9.0+25460+84732953
+    sourcerpm: postgresql-15.20-1.module+el9.9.0+25460+84732953.src.rpm
+  - url: https://cdn.redhat.com/content/dist/rhel9/9/aarch64/appstream/os/Packages/p/postgresql-contrib-15.20-1.module+el9.9.0+25460+84732953.aarch64.rpm
+    repoid: rhel-9-for-aarch64-appstream-rpms
+    checksum: sha256:1d7b8d88cb93c1864e6dd84ac32bb04f8d72e1b56baea2641997b0b7fae94010
+    name: postgresql-contrib
+    evr: 15.20-1.module+el9.9.0+25460+84732953
+    sourcerpm: postgresql-15.20-1.module+el9.9.0+25460+84732953.src.rpm
+  - url: https://cdn.redhat.com/content/dist/rhel9/9/aarch64/appstream/os/Packages/p/postgresql-private-libs-15.20-1.module+el9.9.0+25460+84732953.aarch64.rpm
+    repoid: rhel-9-for-aarch64-appstream-rpms
+    checksum: sha256:43ab5a4dbaab1a825bff7e7920d270a523dd18c0a932c96d140e9937006a45a8
+    name: postgresql-private-libs
+    evr: 15.20-1.module+el9.9.0+25460+84732953
+    sourcerpm: postgresql-15.20-1.module+el9.9.0+25460+84732953.src.rpm
+  - url: https://cdn.redhat.com/content/dist/rhel9/9/aarch64/appstream/os/Packages/p/postgresql-server-15.20-1.module+el9.9.0+25460+84732953.aarch64.rpm
+    repoid: rhel-9-for-aarch64-appstream-rpms
+    checksum: sha256:7323f51e6eefca1435838a991026f662835168c362c749bc0968a525db363afd
+    name: postgresql-server
+    evr: 15.20-1.module+el9.9.0+25460+84732953
+    sourcerpm: postgresql-15.20-1.module+el9.9.0+25460+84732953.src.rpm
+  - url: https://cdn.redhat.com/content/dist/rhel9/9/aarch64/appstream/os/Packages/p/postgresql-upgrade-15.20-1.module+el9.9.0+25460+84732953.aarch64.rpm
+    repoid: rhel-9-for-aarch64-appstream-rpms
+    checksum: sha256:021865058974a05a2515c8f9de2a7c27ad43a756ed6a007ac6f525b74d494363
+    name: postgresql-upgrade
+    evr: 15.20-1.module+el9.9.0+25460+84732953
+    sourcerpm: postgresql-15.20-1.module+el9.9.0+25460+84732953.src.rpm
   - url: https://cdn.redhat.com/content/dist/rhel9/9/aarch64/baseos/os/Packages/s/sqlite-libs-3.34.1-12.el9_9.aarch64.rpm
     repoid: rhel-9-for-aarch64-baseos-rpms
     checksum: sha256:0ba39a53b41a3d55359f92bda9f01ec76d725684ee17416afd174bc6bd1e7a5b
@@ -22,6 +52,11 @@ arches:
     checksum: sha256:fc21b842fcd2924f3cc9d6d6688825ea4e4b9cbc0d8c3e5a3dc7f0965ab10ee0
     name: json-glib
     evr: 1.6.6-1.el9_9.1
+  - url: https://cdn.redhat.com/content/dist/rhel9/9/aarch64/appstream/source/SRPMS/Packages/p/postgresql-15.20-1.module+el9.9.0+25460+84732953.src.rpm
+    repoid: rhel-9-for-aarch64-appstream-source-rpms
+    checksum: sha256:e9c71e00b8288c604862f35c54be5e944fe84ea502d0982637f28bb88ded15e3
+    name: postgresql
+    evr: 15.20-1.module+el9.9.0+25460+84732953
   - url: https://cdn.redhat.com/content/dist/rhel9/9/aarch64/baseos/source/SRPMS/Packages/s/sqlite-3.34.1-12.el9_9.src.rpm
     repoid: rhel-9-for-aarch64-baseos-source-rpms
     checksum: sha256:e12cdbf54fd62d3b91b49a0ce753a5e23b520393a80f76b49fc8f036c031468d
@@ -36,6 +71,36 @@ arches:
     name: json-glib
     evr: 1.6.6-1.el9_9.1
     sourcerpm: json-glib-1.6.6-1.el9_9.1.src.rpm
+  - url: https://cdn.redhat.com/content/dist/rhel9/9/ppc64le/appstream/os/Packages/p/postgresql-15.20-1.module+el9.9.0+25460+84732953.ppc64le.rpm
+    repoid: rhel-9-for-ppc64le-appstream-rpms
+    checksum: sha256:5dab4fa71652d91b8832e9b7445da8c3a4785646900f7c77ceb72badb9cbca5c
+    name: postgresql
+    evr: 15.20-1.module+el9.9.0+25460+84732953
+    sourcerpm: postgresql-15.20-1.module+el9.9.0+25460+84732953.src.rpm
+  - url: https://cdn.redhat.com/content/dist/rhel9/9/ppc64le/appstream/os/Packages/p/postgresql-contrib-15.20-1.module+el9.9.0+25460+84732953.ppc64le.rpm
+    repoid: rhel-9-for-ppc64le-appstream-rpms
+    checksum: sha256:c4a8828baa65d7edac7c4674c62d5b4ae788ea9edfe0457537ee6c89664472b6
+    name: postgresql-contrib
+    evr: 15.20-1.module+el9.9.0+25460+84732953
+    sourcerpm: postgresql-15.20-1.module+el9.9.0+25460+84732953.src.rpm
+  - url: https://cdn.redhat.com/content/dist/rhel9/9/ppc64le/appstream/os/Packages/p/postgresql-private-libs-15.20-1.module+el9.9.0+25460+84732953.ppc64le.rpm
+    repoid: rhel-9-for-ppc64le-appstream-rpms
+    checksum: sha256:e8d2be9457a326d306ee931743139cd66b42be5834762b955830fc152c2f85a9
+    name: postgresql-private-libs
+    evr: 15.20-1.module+el9.9.0+25460+84732953
+    sourcerpm: postgresql-15.20-1.module+el9.9.0+25460+84732953.src.rpm
+  - url: https://cdn.redhat.com/content/dist/rhel9/9/ppc64le/appstream/os/Packages/p/postgresql-server-15.20-1.module+el9.9.0+25460+84732953.ppc64le.rpm
+    repoid: rhel-9-for-ppc64le-appstream-rpms
+    checksum: sha256:fd8d52dfa9f2ee337c7f1fcd1bff486b2a1745bbecde99cec9f99e07b2ade342
+    name: postgresql-server
+    evr: 15.20-1.module+el9.9.0+25460+84732953
+    sourcerpm: postgresql-15.20-1.module+el9.9.0+25460+84732953.src.rpm
+  - url: https://cdn.redhat.com/content/dist/rhel9/9/ppc64le/appstream/os/Packages/p/postgresql-upgrade-15.20-1.module+el9.9.0+25460+84732953.ppc64le.rpm
+    repoid: rhel-9-for-ppc64le-appstream-rpms
+    checksum: sha256:bf0910d4a487016f03efc6e58a1ca7bca952ddc860bdf822a18c6d2634ad5a6a
+    name: postgresql-upgrade
+    evr: 15.20-1.module+el9.9.0+25460+84732953
+    sourcerpm: postgresql-15.20-1.module+el9.9.0+25460+84732953.src.rpm
   - url: https://cdn.redhat.com/content/dist/rhel9/9/ppc64le/baseos/os/Packages/s/sqlite-libs-3.34.1-12.el9_9.ppc64le.rpm
     repoid: rhel-9-for-ppc64le-baseos-rpms
     checksum: sha256:7a83579e2278bf45cb793a7c188aec4cc2f4ef08cdb1e1e7b09366258edc3573
@@ -48,6 +113,11 @@ arches:
     checksum: sha256:fc21b842fcd2924f3cc9d6d6688825ea4e4b9cbc0d8c3e5a3dc7f0965ab10ee0
     name: json-glib
     evr: 1.6.6-1.el9_9.1
+  - url: https://cdn.redhat.com/content/dist/rhel9/9/ppc64le/appstream/source/SRPMS/Packages/p/postgresql-15.20-1.module+el9.9.0+25460+84732953.src.rpm
+    repoid: rhel-9-for-ppc64le-appstream-source-rpms
+    checksum: sha256:e9c71e00b8288c604862f35c54be5e944fe84ea502d0982637f28bb88ded15e3
+    name: postgresql
+    evr: 15.20-1.module+el9.9.0+25460+84732953
   - url: https://cdn.redhat.com/content/dist/rhel9/9/ppc64le/baseos/source/SRPMS/Packages/s/sqlite-3.34.1-12.el9_9.src.rpm
     repoid: rhel-9-for-ppc64le-baseos-source-rpms
     checksum: sha256:e12cdbf54fd62d3b91b49a0ce753a5e23b520393a80f76b49fc8f036c031468d
@@ -62,6 +132,36 @@ arches:
     name: json-glib
     evr: 1.6.6-1.el9_9.1
     sourcerpm: json-glib-1.6.6-1.el9_9.1.src.rpm
+  - url: https://cdn.redhat.com/content/dist/rhel9/9/s390x/appstream/os/Packages/p/postgresql-15.20-1.module+el9.9.0+25460+84732953.s390x.rpm
+    repoid: rhel-9-for-s390x-appstream-rpms
+    checksum: sha256:00585f63cd64c9f5954b8bea57cb90505f98289ce36767cb4ec958ed2633c108
+    name: postgresql
+    evr: 15.20-1.module+el9.9.0+25460+84732953
+    sourcerpm: postgresql-15.20-1.module+el9.9.0+25460+84732953.src.rpm
+  - url: https://cdn.redhat.com/content/dist/rhel9/9/s390x/appstream/os/Packages/p/postgresql-contrib-15.20-1.module+el9.9.0+25460+84732953.s390x.rpm
+    repoid: rhel-9-for-s390x-appstream-rpms
+    checksum: sha256:a89e900013410857a5150281ede645b86c72387d1ef917aef97fb2d082bc2009
+    name: postgresql-contrib
+    evr: 15.20-1.module+el9.9.0+25460+84732953
+    sourcerpm: postgresql-15.20-1.module+el9.9.0+25460+84732953.src.rpm
+  - url: https://cdn.redhat.com/content/dist/rhel9/9/s390x/appstream/os/Packages/p/postgresql-private-libs-15.20-1.module+el9.9.0+25460+84732953.s390x.rpm
+    repoid: rhel-9-for-s390x-appstream-rpms
+    checksum: sha256:6ef6a37a7ecef900b68ec0d570aeadc259ec16fbd4777689083a13a661142fe5
+    name: postgresql-private-libs
+    evr: 15.20-1.module+el9.9.0+25460+84732953
+    sourcerpm: postgresql-15.20-1.module+el9.9.0+25460+84732953.src.rpm
+  - url: https://cdn.redhat.com/content/dist/rhel9/9/s390x/appstream/os/Packages/p/postgresql-server-15.20-1.module+el9.9.0+25460+84732953.s390x.rpm
+    repoid: rhel-9-for-s390x-appstream-rpms
+    checksum: sha256:5f8ce7f1fd6a2094e31982e190e827619ce29bd88d5014f52729f020a3ac47c0
+    name: postgresql-server
+    evr: 15.20-1.module+el9.9.0+25460+84732953
+    sourcerpm: postgresql-15.20-1.module+el9.9.0+25460+84732953.src.rpm
+  - url: https://cdn.redhat.com/content/dist/rhel9/9/s390x/appstream/os/Packages/p/postgresql-upgrade-15.20-1.module+el9.9.0+25460+84732953.s390x.rpm
+    repoid: rhel-9-for-s390x-appstream-rpms
+    checksum: sha256:50d4a25ffdd24dcc33d11626a3c82fd1e750c30d412061d8983ea32f94cbe854
+    name: postgresql-upgrade
+    evr: 15.20-1.module+el9.9.0+25460+84732953
+    sourcerpm: postgresql-15.20-1.module+el9.9.0+25460+84732953.src.rpm
   - url: https://cdn.redhat.com/content/dist/rhel9/9/s390x/baseos/os/Packages/s/sqlite-libs-3.34.1-12.el9_9.s390x.rpm
     repoid: rhel-9-for-s390x-baseos-rpms
     checksum: sha256:89da293ac0fe4afe7ae2d993b91d58cbd09f2f7d7e787fe614c4b3d59254c2d6
@@ -74,6 +174,11 @@ arches:
     checksum: sha256:fc21b842fcd2924f3cc9d6d6688825ea4e4b9cbc0d8c3e5a3dc7f0965ab10ee0
     name: json-glib
     evr: 1.6.6-1.el9_9.1
+  - url: https://cdn.redhat.com/content/dist/rhel9/9/s390x/appstream/source/SRPMS/Packages/p/postgresql-15.20-1.module+el9.9.0+25460+84732953.src.rpm
+    repoid: rhel-9-for-s390x-appstream-source-rpms
+    checksum: sha256:e9c71e00b8288c604862f35c54be5e944fe84ea502d0982637f28bb88ded15e3
+    name: postgresql
+    evr: 15.20-1.module+el9.9.0+25460+84732953
   - url: https://cdn.redhat.com/content/dist/rhel9/9/s390x/baseos/source/SRPMS/Packages/s/sqlite-3.34.1-12.el9_9.src.rpm
     repoid: rhel-9-for-s390x-baseos-source-rpms
     checksum: sha256:e12cdbf54fd62d3b91b49a0ce753a5e23b520393a80f76b49fc8f036c031468d
@@ -88,6 +193,36 @@ arches:
     name: json-glib
     evr: 1.6.6-1.el9_9.1
     sourcerpm: json-glib-1.6.6-1.el9_9.1.src.rpm
+  - url: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/appstream/os/Packages/p/postgresql-15.20-1.module+el9.9.0+25460+84732953.x86_64.rpm
+    repoid: rhel-9-for-x86_64-appstream-rpms
+    checksum: sha256:a5d3e9c299de3a0f4c8635c1c7533b63fbdc305f1e09745577f8146b8367436e
+    name: postgresql
+    evr: 15.20-1.module+el9.9.0+25460+84732953
+    sourcerpm: postgresql-15.20-1.module+el9.9.0+25460+84732953.src.rpm
+  - url: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/appstream/os/Packages/p/postgresql-contrib-15.20-1.module+el9.9.0+25460+84732953.x86_64.rpm
+    repoid: rhel-9-for-x86_64-appstream-rpms
+    checksum: sha256:ac04c5b72b579066a441aa8f51bde4b8d1a88d48851552c95103f7dc545026f7
+    name: postgresql-contrib
+    evr: 15.20-1.module+el9.9.0+25460+84732953
+    sourcerpm: postgresql-15.20-1.module+el9.9.0+25460+84732953.src.rpm
+  - url: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/appstream/os/Packages/p/postgresql-private-libs-15.20-1.module+el9.9.0+25460+84732953.x86_64.rpm
+    repoid: rhel-9-for-x86_64-appstream-rpms
+    checksum: sha256:8188dbda05c1372c7683f7be536ddd21721b9098538e377e476c73e0c89e1257
+    name: postgresql-private-libs
+    evr: 15.20-1.module+el9.9.0+25460+84732953
+    sourcerpm: postgresql-15.20-1.module+el9.9.0+25460+84732953.src.rpm
+  - url: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/appstream/os/Packages/p/postgresql-server-15.20-1.module+el9.9.0+25460+84732953.x86_64.rpm
+    repoid: rhel-9-for-x86_64-appstream-rpms
+    checksum: sha256:356419beca1d1bf9f8b8c20c64efd6fbc12500889e84fec00a775744bd29a178
+    name: postgresql-server
+    evr: 15.20-1.module+el9.9.0+25460+84732953
+    sourcerpm: postgresql-15.20-1.module+el9.9.0+25460+84732953.src.rpm
+  - url: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/appstream/os/Packages/p/postgresql-upgrade-15.20-1.module+el9.9.0+25460+84732953.x86_64.rpm
+    repoid: rhel-9-for-x86_64-appstream-rpms
+    checksum: sha256:c49ea37d0b3857a645e02930610d0832ba600b9c83e99422891b1c31f59a52f3
+    name: postgresql-upgrade
+    evr: 15.20-1.module+el9.9.0+25460+84732953
+    sourcerpm: postgresql-15.20-1.module+el9.9.0+25460+84732953.src.rpm
   - url: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/baseos/os/Packages/s/sqlite-libs-3.34.1-12.el9_9.x86_64.rpm
     repoid: rhel-9-for-x86_64-baseos-rpms
     checksum: sha256:05db28a5bed8569e71f3a9259451c59f4c224238708e440ee7b93f06425d2529
@@ -100,6 +235,11 @@ arches:
     checksum: sha256:fc21b842fcd2924f3cc9d6d6688825ea4e4b9cbc0d8c3e5a3dc7f0965ab10ee0
     name: json-glib
     evr: 1.6.6-1.el9_9.1
+  - url: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/appstream/source/SRPMS/Packages/p/postgresql-15.20-1.module+el9.9.0+25460+84732953.src.rpm
+    repoid: rhel-9-for-x86_64-appstream-source-rpms
+    checksum: sha256:e9c71e00b8288c604862f35c54be5e944fe84ea502d0982637f28bb88ded15e3
+    name: postgresql
+    evr: 15.20-1.module+el9.9.0+25460+84732953
   - url: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/baseos/source/SRPMS/Packages/s/sqlite-3.34.1-12.el9_9.src.rpm
     repoid: rhel-9-for-x86_64-baseos-source-rpms
     checksum: sha256:e12cdbf54fd62d3b91b49a0ce753a5e23b520393a80f76b49fc8f036c031468d
