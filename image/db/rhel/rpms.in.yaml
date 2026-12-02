@@ -1,0 +1,23 @@
+upgradePackages:
+- emacs-filesystem
+- json-glib
+- krb5-libs
+- postgresql
+- postgresql-contrib
+- postgresql-private-libs
+- postgresql-server
+- postgresql-upgrade
+- sqlite-libs
+moduleEnable:
+- postgresql:15
+contentOrigin:
+  repofiles: [ "../../../rpms.rhel.repo", "rpms.appstream.repo" ]
+context:
+  containerfile:
+    file: konflux.Dockerfile
+    stageName: scanner-db-common
+arches:
+- aarch64
+- ppc64le
+- s390x
+- x86_64
