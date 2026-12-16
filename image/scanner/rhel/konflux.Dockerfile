@@ -28,7 +28,7 @@ COPY .konflux/scanner-data/blob-genesis_manifests.json image/scanner/dump/genesi
 
 
 # Common base for scanner slim and full
-FROM registry.access.redhat.com/ubi8-minimal:latest@sha256:732ff27c1d7fcb9e94a7cc828efaa9c71d4c0345929bf566952a70a309b2aea9 AS scanner-common
+FROM registry.access.redhat.com/ubi8-minimal:latest@sha256:64314574ef27a82547752fb0a2a3512658eb4ead9a7367368b2be4432f771097 AS scanner-common
 
 ARG SCANNER_TAG
 
