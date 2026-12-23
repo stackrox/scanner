@@ -584,8 +584,9 @@ jobs:
     # Only run this step on the master branch
     # Note that our scheduled jobs run on the master branch
     if: github.ref == 'refs/heads/master'
-    env:
-      GOOGLE_SA_CIRCLECI_SCANNER: ${{ secrets.GOOGLE_SA_CIRCLECI_SCANNER }}
+    permissions:
+      contents: read
+      id-token: write
     runs-on: ubuntu-24.04
     needs:
       - generate-db-dump
@@ -603,6 +604,14 @@ jobs:
           name: db-dump
           path: /tmp/postgres
 
+      - name: Authenticate to Google Cloud
+        uses: google-github-actions/auth@7c6bc770dae815cd3e89ee6cdf493a5fab2cc093 # ratchet:google-github-actions/auth@v3
+        with:
+          workload_identity_provider: ${{ vars.GCP_WORKLOAD_IDENTITY_PROVIDER }}
+          service_account: ${{ vars.SCANNER_V2_GCP_CI_DUMPS_SERVICE_ACCOUNT }}
+
+      - uses: google-github-actions/setup-gcloud@aa5489c8933f4cc7a4f7d45035b3b1440c9c10db # ratchet:google-github-actions/setup-gcloud@v3
+
       - name: upload-db-dump
         run: ./scripts/ci/jobs/upload-db-dump.sh
 
@@ -610,8 +619,9 @@ jobs:
     # Only run this step on the master branch or any tags
     # Note that our scheduled jobs run on the master branch
     if: github.ref == 'refs/heads/master' || startsWith(github.ref, 'refs/tags/')
-    env:
-      GOOGLE_SA_STACKROX_HUB_VULN_DUMP_UPLOADER: ${{ secrets.GOOGLE_SA_STACKROX_HUB_VULN_DUMP_UPLOADER }}
+    permissions:
+      contents: read
+      id-token: write
     runs-on: ubuntu-24.04
     needs:
       - generate-db-dump
@@ -635,6 +645,13 @@ jobs:
           name: db-dump
           path: /tmp/postgres
 
+      - name: Authenticate to Google Cloud
+        uses: google-github-actions/auth@7c6bc770dae815cd3e89ee6cdf493a5fab2cc093 # ratchet:google-github-actions/auth@v3
+        with:
+          workload_identity_provider: ${{ vars.GCP_WORKLOAD_IDENTITY_PROVIDER }}
+
+      - uses: google-github-actions/setup-gcloud@aa5489c8933f4cc7a4f7d45035b3b1440c9c10db # ratchet:google-github-actions/setup-gcloud@v3
+
       - name: upload-dumps-for-downstream
         run: ./scripts/ci/jobs/upload-dumps-for-downstream.sh
 
@@ -642,8 +659,9 @@ jobs:
     # Only run this step on the master branch
     # Note that our scheduled jobs run on the master branch
     if: github.ref == 'refs/heads/master'
-    env:
-      GOOGLE_SA_CIRCLECI_SCANNER: ${{ secrets.GOOGLE_SA_CIRCLECI_SCANNER }}
+    permissions:
+      contents: read
+      id-token: write
     runs-on: ubuntu-24.04
     needs:
       - generate-db-dump
@@ -659,6 +677,14 @@ jobs:
         with:
           name: vuln-dump
           path: /tmp/vuln-dump
+
+      - name: Authenticate to Google Cloud
+        uses: google-github-actions/auth@7c6bc770dae815cd3e89ee6cdf493a5fab2cc093 # ratchet:google-github-actions/auth@v3
+        with:
+          workload_identity_provider: ${{ vars.GCP_WORKLOAD_IDENTITY_PROVIDER }}
+          service_account: ${{ vars.SCANNER_V2_GCP_CI_DUMPS_SERVICE_ACCOUNT }}
+
+      - uses: google-github-actions/setup-gcloud@aa5489c8933f4cc7a4f7d45035b3b1440c9c10db # ratchet:google-github-actions/setup-gcloud@v3
 
       - name: upload-dumps-for-downstream
         run: ./scripts/ci/jobs/upload-dumps-for-embedding.sh
