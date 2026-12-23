@@ -1,4 +1,4 @@
-FROM registry.redhat.io/rhel9/postgresql-15:latest@sha256:fa9e5e3700c4944829b9a79924d1822ff643edcd08794e290df78285ca5868fd AS scanner-db-common
+FROM registry.redhat.io/rhel9/postgresql-15:latest@sha256:7f47015b25dc2beb80ecba3b18f687e1644cc0e3e2551c225dcd301da308c5ff AS scanner-db-common
 
 ARG SCANNER_TAG
 RUN if [[ "$SCANNER_TAG" == "" ]]; then >&2 echo "error: required SCANNER_TAG arg is unset"; exit 6; fi
