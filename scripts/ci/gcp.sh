@@ -19,8 +19,8 @@ setup_gcp() {
     if [[ "$#" -gt 0 ]]; then
         service_account="$1"
     else
-        require_environment "GOOGLE_SA_CIRCLECI_SCANNER"
-        service_account="${GOOGLE_SA_CIRCLECI_SCANNER}"
+        require_environment "GOOGLE_SA_SCANNER_E2E_CI"
+        service_account="${GOOGLE_SA_SCANNER_E2E_CI}"
     fi
 
     require_executable "gcloud"
