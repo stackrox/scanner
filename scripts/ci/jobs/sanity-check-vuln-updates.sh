@@ -13,8 +13,6 @@
 #   gsutil stat "gs://definitions.stackrox.io/*/diff.zip"
 
 ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")"/../../.. && pwd)"
-# shellcheck source=../../../scripts/ci/gcp.sh
-source "$ROOT/scripts/ci/gcp.sh"
 # shellcheck source=../../../scripts/ci/lib.sh
 source "$ROOT/scripts/ci/lib.sh"
 
@@ -221,10 +219,6 @@ FPATH_DIFF_GSUTIL_STAT="$WORKING_DIR/metadata.txt"
 FPATH_TRANSCRIPT="$WORKING_DIR/transcript.txt"
 MAX_GCS_OBJECT_AGE_SECONDS=$((8 * 3600))
 FAILURE_COUNT=0
-
-# Setup GCP
-require_environment "GOOGLE_SA_STACKROX_HUB_VULN_DUMP_UPLOADER"
-setup_gcp "${GOOGLE_SA_STACKROX_HUB_VULN_DUMP_UPLOADER}"
 
 # Initialize working dir
 rm -rf "$WORKING_DIR"
