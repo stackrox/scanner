@@ -1,8 +1,6 @@
 #!/usr/bin/env bash
 
 ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")"/../../.. && pwd)"
-# shellcheck source=../../../scripts/ci/gcp.sh
-source "$ROOT/scripts/ci/gcp.sh"
 # shellcheck source=../../../scripts/ci/lib.sh
 source "$ROOT/scripts/ci/lib.sh"
 
@@ -15,9 +13,6 @@ upload_dumps_for_downstream() {
     fi
 
     info "Starting dumps upload"
-
-    require_environment "GOOGLE_SA_STACKROX_HUB_VULN_DUMP_UPLOADER"
-    setup_gcp "${GOOGLE_SA_STACKROX_HUB_VULN_DUMP_UPLOADER}"
 
     local scanner_version
 
@@ -42,14 +37,14 @@ upload_dumps_for_downstream() {
     destination="gs://definitions.stackrox.io/scanner-data/${scanner_version}/"
 
     info "Uploading dumps"
-    gsutil cp /tmp/vuln-dump/nvd-definitions.zip "$destination"
-    gsutil cp /tmp/vuln-dump/k8s-definitions.zip "$destination"
-    gsutil cp /tmp/vuln-dump/istio-definitions.zip "$destination"
-    gsutil cp /tmp/vuln-dump/repo2cpe.zip "$destination"
-    gsutil cp /tmp/postgres/pg-definitions.sql.gz "$destination"
+    gcloud storage cp /tmp/vuln-dump/nvd-definitions.zip "$destination"
+    gcloud storage cp /tmp/vuln-dump/k8s-definitions.zip "$destination"
+    gcloud storage cp /tmp/vuln-dump/istio-definitions.zip "$destination"
+    gcloud storage cp /tmp/vuln-dump/repo2cpe.zip "$destination"
+    gcloud storage cp /tmp/postgres/pg-definitions.sql.gz "$destination"
     # Note that we include genesis manifests for the downstream to avoid the situation when dumps taken from
     # GCloud are older than manifests taken from the source code repo.
-    gsutil cp "$ROOT/image/scanner/dump/genesis_manifests.json" "$destination"
+    gcloud storage cp "$ROOT/image/scanner/dump/genesis_manifests.json" "$destination"
 }
 
 upload_dumps_for_downstream "$*"
