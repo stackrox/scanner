@@ -468,7 +468,7 @@ jobs:
     env:
       GOOGLE_SA_STACKROX_HUB_VULN_DUMP_UPLOADER: ${{ secrets.GOOGLE_SA_STACKROX_HUB_VULN_DUMP_UPLOADER }}
       SCANNER_GCP_SERVICE_ACCOUNT_CREDS: ${{ secrets.SCANNER_GCP_SERVICE_ACCOUNT_CREDS }}
-      GOOGLE_SA_CIRCLECI_SCANNER: ${{ secrets.GOOGLE_SA_CIRCLECI_SCANNER }}
+      GOOGLE_SA_SCANNER_E2E_CI: ${{ secrets.GOOGLE_SA_SCANNER_E2E_CI }}
     runs-on: ubuntu-24.04
     needs:
       - generate-genesis-dump
@@ -585,7 +585,7 @@ jobs:
     # Note that our scheduled jobs run on the master branch
     if: github.ref == 'refs/heads/master'
     env:
-      GOOGLE_SA_CIRCLECI_SCANNER: ${{ secrets.GOOGLE_SA_CIRCLECI_SCANNER }}
+      GOOGLE_SA_SCANNER_E2E_CI: ${{ secrets.GOOGLE_SA_SCANNER_E2E_CI }}
     runs-on: ubuntu-24.04
     needs:
       - generate-db-dump
@@ -643,7 +643,7 @@ jobs:
     # Note that our scheduled jobs run on the master branch
     if: github.ref == 'refs/heads/master'
     env:
-      GOOGLE_SA_CIRCLECI_SCANNER: ${{ secrets.GOOGLE_SA_CIRCLECI_SCANNER }}
+      GOOGLE_SA_SCANNER_E2E_CI: ${{ secrets.GOOGLE_SA_SCANNER_E2E_CI }}
     runs-on: ubuntu-24.04
     needs:
       - generate-db-dump
