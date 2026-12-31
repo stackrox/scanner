@@ -1,8 +1,6 @@
 #!/usr/bin/env bash
 
 ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")"/../../.. && pwd)"
-# shellcheck source=../../../scripts/ci/gcp.sh
-source "$ROOT/scripts/ci/gcp.sh"
 # shellcheck source=../../../scripts/ci/lib.sh
 source "$ROOT/scripts/ci/lib.sh"
 
@@ -21,7 +19,7 @@ create_diff_dumps() {
         idx=$((idx+1))
         dump_file_name="${dumploc##*/}"
         echo "Pulling genesis dump from ${dumploc}"
-        gsutil cp "${dumploc}" .
+        gcloud storage cp "${dumploc}" .
         timestamp_in_zip="$(unzip -p "${dump_file_name}" manifest.json | jq -r '.until')"
         echo "Got timestamps -- from zip: ${timestamp_in_zip}; from manifest: ${timestamp}"
         [[ "${timestamp_in_zip}" == "${timestamp}" ]] # Assertion on the manifest contents
@@ -51,7 +49,7 @@ upload_diff_dumps() {
         if is_in_PR_context; then
             cmd+=(echo "Would do")
         fi
-        "${cmd[@]}" gsutil cp "${expected_zip_file_loc}" gs://definitions.stackrox.io/"${diffUUID}"/diff.zip
+        "${cmd[@]}" gcloud storage cp "${expected_zip_file_loc}" gs://definitions.stackrox.io/"${diffUUID}"/diff.zip
     done < <(jq -r '.knownGenesisDumps | .[]| [.uuid] | @tsv' < image/scanner/dump/genesis_manifests.json)
 
     # If we're in a PR context, let's save the diff built on top of the latest genesis dump (as opposed to all the
@@ -93,7 +91,7 @@ scanner_v2_create_and_upload_bundle() {
 
     # Prepare k8s and istio dump
     mkdir -p /tmp/scratch
-    gsutil cp -r gs://definitions.stackrox.io/cve2/* /tmp/scratch/
+    gcloud storage cp --recursive 'gs://definitions.stackrox.io/cve2/*' /tmp/scratch/
     cd /tmp/scratch
     zip -r /tmp/offline-dump/k8s-istio.zip *
 
@@ -104,7 +102,7 @@ scanner_v2_create_and_upload_bundle() {
     if is_in_PR_context; then
         cmd+=(echo "Would do")
     fi
-    "${cmd[@]}" gsutil cp scanner-vuln-updates.zip gs://sr-roxc/scanner/scanner-vuln-updates.zip
+    "${cmd[@]}" gcloud storage cp scanner-vuln-updates.zip gs://sr-roxc/scanner/scanner-vuln-updates.zip
 }
 
 # scanner_v4_create_and_add_bundles() creates versioned offline bundles for V4
@@ -189,34 +187,20 @@ upload_bundles() {
     if is_in_PR_context; then
         cmd+=(echo "Would do")
     fi
-    "${cmd[@]}" gsutil cp scanner-vuln-updates.zip gs://scanner-support-public/offline/v1/scanner-vuln-updates.zip
+    "${cmd[@]}" gcloud storage cp scanner-vuln-updates.zip gs://scanner-support-public/offline/v1/scanner-vuln-updates.zip
     for f in scanner-vulns-*.zip; do
         version=$(echo "$f" | sed 's/scanner-vulns-\(.*\)\.zip/\1/')
-        "${cmd[@]}" gsutil cp "$f" gs://scanner-support-public/offline/v1/${version}/scanner-vulns-${version}.zip
+        "${cmd[@]}" gcloud storage cp "$f" "gs://scanner-support-public/offline/v1/${version}/scanner-vulns-${version}.zip"
     done
 }
 
 diff_dumps() {
     info "Starting diff dumps"
 
-    # These are not needed until later, but no reason to continue if these do not exist.
-    require_environment "GOOGLE_SA_STACKROX_HUB_VULN_DUMP_UPLOADER"
-    require_environment "SCANNER_GCP_SERVICE_ACCOUNT_CREDS"
-
-    # Create diff dumps
-    setup_gcp
     create_diff_dumps
-
-    # Upload diff dumps
-    setup_gcp "${GOOGLE_SA_STACKROX_HUB_VULN_DUMP_UPLOADER}"
     upload_diff_dumps
-
-    # Create offline dump
     scanner_v2_create_and_upload_bundle
     scanner_v4_create_and_add_bundles
-
-    # Upload offline dump
-    setup_gcp "${SCANNER_GCP_SERVICE_ACCOUNT_CREDS}"
     upload_bundles
 }
 
