@@ -243,12 +243,19 @@ func (l lister) ListFeatures(files analyzer.Files) ([]database.FeatureVersion, e
 		}
 	}
 
-	// Convert the map to a slice
+	// Convert the map to a slice.
+	//
+	// handleComponent already drops any package definition whose binary package
+	// name was marked "deinstall", so every entry in packagesMap was contributed
+	// by at least one installed binary package. Feature.Name holds the *source*
+	// package name for Debian and Ubuntu, so filtering it against the removed
+	// *binary* names a second time here only discards installed packages: for
+	// example removing the binary package "perl" with `apt-get remove perl`
+	// leaves the essential "perl-base" installed, and both declare
+	// "Source: perl".
 	packages := make([]database.FeatureVersion, 0, len(packagesMap))
 	for _, pkg := range packagesMap {
-		if !removedPackages.Contains(pkg.Feature.Name) {
-			packages = append(packages, *pkg)
-		}
+		packages = append(packages, *pkg)
 	}
 
 	return packages, nil

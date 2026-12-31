@@ -53,6 +53,13 @@ func TestDpkgFeatureDetection(t *testing.T) {
 					Feature: database.Feature{Name: "netbase"},
 					Version: "5.6",
 				},
+				// The binary package "apt" is deinstalled, but "libapt-pkg5.0"
+				// is still installed and declares "Source: apt", so the apt
+				// source package must still be reported.
+				{
+					Feature: database.Feature{Name: "apt"},
+					Version: "1.6.12",
+				},
 				{
 					Feature:                  database.Feature{Name: "pkg-source"},
 					Version:                  "1.1.8-3.1ubuntu3",
@@ -82,6 +89,32 @@ func TestDpkgFeatureDetection(t *testing.T) {
 					"my-jar.jar":                                {Contents: []byte("jar contents")},
 					"lib/linux/libgcc5.so.1":                    {ELFMetadata: &elf.Metadata{Sonames: []string{"gcc5.so.1"}}},
 					"lib/linux/libsomelib.so.1":                 {ELFMetadata: &elf.Metadata{Sonames: []string{"somelib.so.1"}, ImportedLibraries: []string{"gcc5.so.1"}}},
+				},
+			),
+		},
+		// A removed package with no installed package built from the same
+		// source must still be left out of the results.
+		{
+			FeatureVersions: []database.FeatureVersion{
+				{
+					Feature: database.Feature{Name: "keeper"},
+					Version: "3.0.0",
+				},
+			},
+			Files: tarutil.CreateNewLayerFiles(
+				map[string]analyzer.FileData{
+					"var/lib/dpkg/status": {Contents: []byte(
+						"Package: ghost\n" +
+							"Status: deinstall ok config-files\n" +
+							"Architecture: amd64\n" +
+							"Version: 2.0.0\n" +
+							"\n" +
+							"Package: keeper\n" +
+							"Status: install ok installed\n" +
+							"Architecture: amd64\n" +
+							"Version: 3.0.0\n" +
+							"\n",
+					)},
 				},
 			),
 		},
